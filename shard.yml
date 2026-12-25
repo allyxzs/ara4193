@@ -1,0 +1,10 @@
+name: ara4193
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Pet Emergencies Chronicler — Chronicler for pet emergencies with a timeline, described photos, milestones and a look back (ARA 4193, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4193:
+    main: src/main.cr
